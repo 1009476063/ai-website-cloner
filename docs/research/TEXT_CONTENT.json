@@ -1,0 +1,1616 @@
+[
+  {
+    "text": "iOS 26 ready — open files directly into LCSign",
+    "tag": "p",
+    "classes": "text-center text-[12.5px] font-semibold leading-snug text-white",
+    "href": null
+  },
+  {
+    "text": "See file management",
+    "tag": "a",
+    "classes": "hidden shrink-0 items-center gap-1 rounded-full",
+    "href": "https://www.sign.lc/#files"
+  },
+  {
+    "text": "LCSign",
+    "tag": "span",
+    "classes": "text-[15px] font-semibold tracking-tight",
+    "href": "https://www.sign.lc/"
+  },
+  {
+    "text": "Home",
+    "tag": "a",
+    "classes": "rounded-full px-3 py-1.5 transition-colors hover:text-bitan-500",
+    "href": "https://www.sign.lc/"
+  },
+  {
+    "text": "Product",
+    "tag": "button",
+    "classes": "inline-flex items-center gap-1 rounded-full px-3",
+    "href": null
+  },
+  {
+    "text": "LoadControl Engine",
+    "tag": "div",
+    "classes": "text-[13.5px] font-semibold text-ink",
+    "href": "https://www.sign.lc/#engine"
+  },
+  {
+    "text": "Dynamic library injection & runtime control",
+    "tag": "div",
+    "classes": "mt-0.5 text-[12px] text-ink-mute",
+    "href": "https://www.sign.lc/#engine"
+  },
+  {
+    "text": "In-App Update",
+    "tag": "div",
+    "classes": "text-[13.5px] font-semibold text-ink",
+    "href": "https://www.sign.lc/#self-update"
+  },
+  {
+    "text": "One tap, always on the latest build",
+    "tag": "div",
+    "classes": "mt-0.5 text-[12px] text-ink-mute",
+    "href": "https://www.sign.lc/#self-update"
+  },
+  {
+    "text": "All Features",
+    "tag": "div",
+    "classes": "text-[13.5px] font-semibold text-ink",
+    "href": "https://www.sign.lc/#features"
+  },
+  {
+    "text": "Certificates, plugins, resources & install — one stop",
+    "tag": "div",
+    "classes": "mt-0.5 text-[12px] text-ink-mute",
+    "href": "https://www.sign.lc/#features"
+  },
+  {
+    "text": "File Manager",
+    "tag": "div",
+    "classes": "text-[13.5px] font-semibold text-ink",
+    "href": "https://www.sign.lc/#files"
+  },
+  {
+    "text": "Code / Hex editing · Mach-O · Assets.car · LAN transfer",
+    "tag": "div",
+    "classes": "mt-0.5 text-[12px] text-ink-mute",
+    "href": "https://www.sign.lc/#files"
+  },
+  {
+    "text": "Workflow",
+    "tag": "div",
+    "classes": "text-[13.5px] font-semibold text-ink",
+    "href": "https://www.sign.lc/#workflow"
+  },
+  {
+    "text": "From import to install in plain steps",
+    "tag": "div",
+    "classes": "mt-0.5 text-[12px] text-ink-mute",
+    "href": "https://www.sign.lc/#workflow"
+  },
+  {
+    "text": "Donate",
+    "tag": "a",
+    "classes": "rounded-full px-3 py-1.5 transition-colors hover:text-bitan-500",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Download",
+    "tag": "a",
+    "classes": "rounded-full px-3 py-1.5 transition-colors hover:text-bitan-500",
+    "href": "https://res.lcsignx.com/LCSign.ipa?preview=download"
+  },
+  {
+    "text": "About",
+    "tag": "a",
+    "classes": "rounded-full px-3 py-1.5 transition-colors hover:text-bitan-500",
+    "href": "https://www.sign.lc/#support"
+  },
+  {
+    "text": "Buy a coffee",
+    "tag": "a",
+    "classes": "lift inline-flex items-center gap-1.5 rounded-full",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Current version",
+    "tag": "div",
+    "classes": "mb-6 inline-flex items-center gap-2 rounded-full",
+    "href": null
+  },
+  {
+    "text": "1.1-7",
+    "tag": "div",
+    "classes": "mb-6 inline-flex items-center gap-2 rounded-full",
+    "href": null
+  },
+  {
+    "text": "LCSign",
+    "tag": "span",
+    "classes": "block italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Signing",
+    "tag": "span",
+    "classes": "text-ink",
+    "href": null
+  },
+  {
+    "text": ", clean and elegant.",
+    "tag": "span",
+    "classes": "block text-ink-soft",
+    "href": null
+  },
+  {
+    "text": "An on-device iOS app packager & signer. Certificates, plugins, resources and installation in one place — every step runs on your device.",
+    "tag": "p",
+    "classes": "mt-7 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "A single shade of celadon. Quiet as paper.",
+    "tag": "p",
+    "classes": "mt-7 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Meet the LoadControl engine",
+    "tag": "a",
+    "classes": "lift inline-flex items-center justify-center gap-2",
+    "href": "https://www.sign.lc/#engine"
+  },
+  {
+    "text": "Install",
+    "tag": "a",
+    "classes": "lift inline-flex items-center justify-center gap-2",
+    "href": "https://www.sign.lc/install"
+  },
+  {
+    "text": "Workspace",
+    "tag": "dt",
+    "classes": "text-xs uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Project-isolated",
+    "tag": "dd",
+    "classes": "mt-1 text-sm font-medium text-ink md:text-[15px]",
+    "href": null
+  },
+  {
+    "text": "Pipeline",
+    "tag": "dt",
+    "classes": "text-xs uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Background queue",
+    "tag": "dd",
+    "classes": "mt-1 text-sm font-medium text-ink md:text-[15px]",
+    "href": null
+  },
+  {
+    "text": "Files app",
+    "tag": "dt",
+    "classes": "text-xs uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "All formats",
+    "tag": "dd",
+    "classes": "mt-1 text-sm font-medium text-ink md:text-[15px]",
+    "href": null
+  },
+  {
+    "text": "LoadControl Engine",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "Injection engine,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "plugin control",
+    "tag": "span",
+    "classes": "italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Toggle, reorder, inspect, debug. Boot logs, crash traces and AI-assisted analysis are all built in. Visible. Reversible.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Tap to enable",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Toggle each dylib in-app. Takes effect on next launch — no re-signing required.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Custom order",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Reorder dynamic libraries so dependencies load exactly the way you expect.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Crash self-heal",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "On repeated crashes, the prime suspect plugin is auto-disabled — no infinite-relaunch nightmare.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Instant",
+    "tag": "div",
+    "classes": "display text-[26px] leading-none text-bitan-500 sm:text-[30px]",
+    "href": null
+  },
+  {
+    "text": "Toggle effect",
+    "tag": "div",
+    "classes": "mt-1.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "min",
+    "tag": "span",
+    "classes": "ml-0.5 align-baseline text-[13px] font-medium text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Crash window",
+    "tag": "div",
+    "classes": "mt-1.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "≥ 3",
+    "tag": "div",
+    "classes": "display text-[26px] leading-none text-bitan-500 sm:text-[30px]",
+    "href": null
+  },
+  {
+    "text": "Self-heal trigger",
+    "tag": "div",
+    "classes": "mt-1.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "When a plugin breaks, why, and how to recover.",
+    "tag": "span",
+    "classes": "italic",
+    "href": null
+  },
+  {
+    "text": "LoadControl wants those three answers to be obvious.",
+    "tag": "span",
+    "classes": "mt-1 inline-block text-[12px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "startup.log",
+    "tag": "span",
+    "classes": "font-mono text-[10.5px] uppercase tracking-kicker text-white/55",
+    "href": null
+  },
+  {
+    "text": "2 entries",
+    "tag": "span",
+    "classes": "text-[10.5px] text-white/40",
+    "href": null
+  },
+  {
+    "text": "[00:28:42] ==== LoadControl init ====\n[00:28:42] scanning App.app/Frameworks\n[00:28:42] loaded FLEX.dylib      -> 0x39723c550\n[00:28:42] loaded Reveal.dylib    -> 0x39723dbd0\n[00:28:42] crash handlers installed (NSException + 6)\n[00:28:46] NSException handler re-armed\n[00:28:46] ==== done: 2 entries ====",
+    "tag": "pre",
+    "classes": "flex-1 overflow-x-auto whitespace-pre px-4 py-3",
+    "href": null
+  },
+  {
+    "text": "LoadControl",
+    "tag": "div",
+    "classes": "font-mono text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Enabled",
+    "tag": "div",
+    "classes": "text-[11px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Sideloaded dylibs",
+    "tag": "div",
+    "classes": "mb-2 text-[11px] font-medium uppercase tracking-kicker",
+    "href": null
+  },
+  {
+    "text": "FLEX.dylib",
+    "tag": "span",
+    "classes": "truncate font-mono text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Reveal.dylib",
+    "tag": "span",
+    "classes": "truncate font-mono text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Inspector.dylib",
+    "tag": "span",
+    "classes": "truncate font-mono text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "NetMon.dylib",
+    "tag": "span",
+    "classes": "truncate font-mono text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Logger.dylib",
+    "tag": "span",
+    "classes": "truncate font-mono text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Settings",
+    "tag": "div",
+    "classes": "mb-2 text-[11px] font-medium uppercase tracking-kicker",
+    "href": null
+  },
+  {
+    "text": "Disable suspicious plugin on crash",
+    "tag": "div",
+    "classes": "text-[13px] font-medium text-amber-900",
+    "href": null
+  },
+  {
+    "text": "Disable all on repeated crashes",
+    "tag": "div",
+    "classes": "text-[13px] font-medium text-amber-900",
+    "href": null
+  },
+  {
+    "text": "On crash the first dylib in the stack is auto-disabled;",
+    "tag": "p",
+    "classes": "mt-2.5 px-1 text-[11px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "≥ 3 crashes in 2 minutes triggers full disable (safe mode).",
+    "tag": "p",
+    "classes": "mt-2.5 px-1 text-[11px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Logs",
+    "tag": "div",
+    "classes": "mb-2 text-[11px] font-medium uppercase tracking-kicker",
+    "href": null
+  },
+  {
+    "text": "Startup log",
+    "tag": "div",
+    "classes": "text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Order & addresses",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Crash log",
+    "tag": "div",
+    "classes": "text-[13px] font-medium text-amber-700",
+    "href": null
+  },
+  {
+    "text": "Stack parse · AI locate",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] text-amber-600/80",
+    "href": null
+  },
+  {
+    "text": "Project detail",
+    "tag": "div",
+    "classes": "font-mono text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "DemoApp · v",
+    "tag": "div",
+    "classes": "text-[11px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "1.0-7",
+    "tag": "div",
+    "classes": "text-[11px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Injected plugins",
+    "tag": "div",
+    "classes": "text-[11px] font-medium uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Clear",
+    "tag": "span",
+    "classes": "text-ink-mute hover:text-red-500 transition-colors cursor-default",
+    "href": null
+  },
+  {
+    "text": "+ Add",
+    "tag": "span",
+    "classes": "font-medium text-bitan-500 cursor-default",
+    "href": null
+  },
+  {
+    "text": "FLEX.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Debug Menu",
+    "tag": "span",
+    "classes": "text-[11px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Injected",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-emerald-200",
+    "href": null
+  },
+  {
+    "text": "Reveal.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via LoadControl",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-amber-200",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Inspector.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via LoadControl",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-amber-200",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "NetMon.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via LoadControl",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-amber-200",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Logger.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via LoadControl",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-amber-200",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "HotPatch.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via main binary",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-ink-line",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Tracer.dylib",
+    "tag": "span",
+    "classes": "font-mono text-[13px] font-medium text-ink truncate",
+    "href": null
+  },
+  {
+    "text": "Via LoadControl",
+    "tag": "span",
+    "classes": "inline-flex items-center rounded-full border border-amber-200",
+    "href": null
+  },
+  {
+    "text": "Pending",
+    "tag": "span",
+    "classes": "text-[10.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Pending changes:",
+    "tag": "div",
+    "classes": "text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "added",
+    "tag": "span",
+    "classes": "font-medium text-amber-700",
+    "href": null
+  },
+  {
+    "text": "Tap “Sign & Install” below to apply",
+    "tag": "div",
+    "classes": "font-medium text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Injection",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "Plugin import,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "compatibility",
+    "tag": "span",
+    "classes": "italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "in practice.",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "dylib / deb / ZIP bundles dropped in as-is. Target the main executable, an extension, or any framework. Visible, editable, reversible — before you ship.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Bulk import",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Drop dylib / deb / ZIP archives directly. Inner resources are unpacked and recognized automatically.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Two modes",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Classic injection through the main binary, or controlled injection via LoadControl. Switch on demand.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Path targeting",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Aim each plugin at the main app, an extension, or any specific framework.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Side by side",
+    "tag": "div",
+    "classes": "text-[14px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Fully compatible with traditional LC_LOAD_DYLIB linkage and the new framework-based injection at the same time.",
+    "tag": "p",
+    "classes": "mt-1 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "In-App Update",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "One tap,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "fully updated",
+    "tag": "span",
+    "classes": "italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Updates happen inside LCSign. Your workspace and settings stay untouched, and the app restarts itself when it’s done.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Auto update",
+    "tag": "div",
+    "classes": "display mt-4 text-[20px] leading-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Preparing the new build…",
+    "tag": "div",
+    "classes": "mt-1.5 text-[12.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Updating",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "72%",
+    "tag": "span",
+    "classes": "font-mono text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Check for new version",
+    "tag": "span",
+    "classes": "text-ink-soft",
+    "href": null
+  },
+  {
+    "text": "Prepare update",
+    "tag": "span",
+    "classes": "text-ink-soft",
+    "href": null
+  },
+  {
+    "text": "In progress",
+    "tag": "span",
+    "classes": "inline-flex items-center gap-1.5 text-[11px] font-medium",
+    "href": null
+  },
+  {
+    "text": "Finish install",
+    "tag": "span",
+    "classes": "text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Waiting",
+    "tag": "span",
+    "classes": "text-[11px] text-ink-mute/70",
+    "href": null
+  },
+  {
+    "text": "Features",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "restrained",
+    "tag": "span",
+    "classes": "text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "toolkit",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "holding everything you actually use.",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "Signing, injection, file work — three high-frequency chores, made comfortable.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Project workspace",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Import an IPA or unpacked .app directory. Each project lives in its own workspace and can have its name, bundle ID and icon edited directly.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Signing & packaging",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Pending changes, packaging and signing in a single pass. Sign an existing IPA only, or trigger install only — your call.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Background queue",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Long jobs hand off to a queue and keep running, with progress on Dynamic Island and the Lock Screen Live Activity.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Certificate manager",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Centralized P12 + provisioning profile management. Auto-pairing, expiry / Team / UID at a glance, on-demand revocation lookup.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "File manager",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Comfortable browsing: copy, move, compress, extract, search, hex view, Mach-O editing — all built in.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "LAN transfer",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "One tap to start a web upload / download server. Any browser on the same Wi-Fi can hit the workspace.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "System integration",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Share sheet, “Open in LCSign”, Dynamic Island Live Activity and local notifications.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Personalization",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Custom accent color, app icon, and a subtle versioned watermark in the Dynamic Island area.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Multilingual",
+    "tag": "h3",
+    "classes": "mt-5 text-[17px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Built-in support for Simplified Chinese, Traditional Chinese, English and Vietnamese — ready for users worldwide.",
+    "tag": "p",
+    "classes": "mt-2 text-sm leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "File Management",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "Every file,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "ready locally",
+    "tag": "span",
+    "classes": "italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "LCSign ships with a full file manager — descend into any depth, recursive search, multi-select, copy / cut / compress / extract. A developer-friendly editor with proper find & replace; a hex editor; Mach-O dependency editing; Assets.car browsing — all native. Open transfer to upload and download from any device on the same Wi-Fi.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Files",
+    "tag": "span",
+    "classes": "text-[13px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Documents",
+    "tag": "span",
+    "classes": "rounded-full bg-bitan-50 px-2 py-0.5 text-[10.5px]",
+    "href": null
+  },
+  {
+    "text": "Name ↑",
+    "tag": "span",
+    "classes": "rounded-md px-1.5 py-0.5 text-[10.5px] uppercase",
+    "href": null
+  },
+  {
+    "text": "Search files (recursive across nested folders)",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "DemoApp",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Project workspace",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "TestApp.ipa",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "12.4 MB · sign / install",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Tweak.app",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "openable bundle",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Assets.car",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "247 assets · browsable",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Reveal.dylib",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Mach-O · editable deps",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Info.plist",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Structured preview",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Resources.zip",
+    "tag": "div",
+    "classes": "truncate text-[13px] font-medium text-ink",
+    "href": null
+  },
+  {
+    "text": "Encrypted · enter password",
+    "tag": "div",
+    "classes": "mt-0.5 truncate text-[11.5px] text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "7 items",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "Copy · Cut · Compress · Extract",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "LAN Transfer",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-bitan-100",
+    "href": null
+  },
+  {
+    "text": "Local network transfer",
+    "tag": "div",
+    "classes": "display mt-1 text-[20px] leading-tight",
+    "href": null
+  },
+  {
+    "text": "Open browser",
+    "tag": "div",
+    "classes": "text-[10.5px] uppercase tracking-kicker text-bitan-100",
+    "href": null
+  },
+  {
+    "text": "http://192.168.31.233",
+    "tag": "div",
+    "classes": "mt-1 font-mono text-[15px] tracking-tight",
+    "href": null
+  },
+  {
+    "text": ":8088",
+    "tag": "span",
+    "classes": "text-bitan-100",
+    "href": null
+  },
+  {
+    "text": "Server running",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "Background-kept; transfer continues after you leave the app",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "Upload, download, rename, delete",
+    "tag": "span",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "Ports 8088–8098 auto-selected. Traffic stays on your subnet — never the public internet, and nothing is uploaded.",
+    "tag": "div",
+    "classes": "relative mt-auto pt-6 text-[11.5px] leading-relaxed",
+    "href": null
+  },
+  {
+    "text": "Code & text editor",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Syntax highlight, line numbers, code-symbol keyboard bar, system-level find & replace. From JSON, Swift, Python to entitlements / strings — edit them all in place.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Hex editor",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Any binary, side-by-side hex / ASCII columns, with quick offset, selection and byte-length info — handy for magic numbers, headers and embedded resources.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Mach-O dependencies",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "See exactly which dylibs an executable links against, grouped by load command, add / remove / rewrite on the fly.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Assets.car browsing",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Crack open compiled iOS asset catalogs. Image grid with real dimensions and @2x / @3x maths, export per-image or whole bundle.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "All-format preview",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Image / SVG / video / audio / Plist / text grouped by kind. Pinch-zoom, tile preview, multi-select export to a single ZIP.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Archives & compression",
+    "tag": "h3",
+    "classes": "text-[14.5px] font-semibold tracking-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "ZIP (encrypted included), TAR, GZ, XZ, 7z, deb — all recognized. Multi-select to ZIP with 4 compression levels and an optional password.",
+    "tag": "p",
+    "classes": "mt-1.5 text-[12.5px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Workflow",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "From import to install,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "every step is",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "visible",
+    "tag": "span",
+    "classes": "italic text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "LCSign breaks signing into clear steps — you always know where you are and what’s left.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "STEP",
+    "tag": "span",
+    "classes": "font-mono text-[10.5px] uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Import",
+    "tag": "h3",
+    "classes": "display mt-6 text-[24px] leading-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Bring IPA, dylibs and certificates into the workspace. Everything stays on your device.",
+    "tag": "p",
+    "classes": "mt-2.5 flex-1 text-[13px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "STEP",
+    "tag": "span",
+    "classes": "font-mono text-[10.5px] uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Configure",
+    "tag": "h3",
+    "classes": "display mt-6 text-[24px] leading-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Tweak name, identifier and icon; add or remove plugins. Every change is reversible.",
+    "tag": "p",
+    "classes": "mt-2.5 flex-1 text-[13px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "STEP",
+    "tag": "span",
+    "classes": "font-mono text-[10.5px] uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Process",
+    "tag": "h3",
+    "classes": "display mt-6 text-[24px] leading-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Sign and package in one tap, queueable in the background, progress mirrored on Live Activity.",
+    "tag": "p",
+    "classes": "mt-2.5 flex-1 text-[13px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "STEP",
+    "tag": "span",
+    "classes": "font-mono text-[10.5px] uppercase tracking-kicker text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "Install",
+    "tag": "h3",
+    "classes": "display mt-6 text-[24px] leading-tight text-ink",
+    "href": null
+  },
+  {
+    "text": "Install straight to the device when done, or export the IPA and share.",
+    "tag": "p",
+    "classes": "mt-2.5 flex-1 text-[13px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Everything happens inside LCSign. No tool-hopping required.",
+    "tag": "p",
+    "classes": "mt-10 text-center text-[12.5px] tracking-wide text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Identity",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "One style,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "four moods.",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "Four hand-picked icon sets — Bitan green, Jilán blue, Luòxiá amber, and Fēiyīng pink. Switch from the in-app theme picker so your home screen matches the day.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Bitan",
+    "tag": "div",
+    "classes": "display text-[20px] leading-tight text-ink sm:text-[22px]",
+    "href": null
+  },
+  {
+    "text": "Default",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Jilan",
+    "tag": "div",
+    "classes": "display text-[20px] leading-tight text-ink sm:text-[22px]",
+    "href": null
+  },
+  {
+    "text": "Icon 01",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Luoxia",
+    "tag": "div",
+    "classes": "display text-[20px] leading-tight text-ink sm:text-[22px]",
+    "href": null
+  },
+  {
+    "text": "Icon 02",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Feiying",
+    "tag": "div",
+    "classes": "display text-[20px] leading-tight text-ink sm:text-[22px]",
+    "href": null
+  },
+  {
+    "text": "Icon 03",
+    "tag": "div",
+    "classes": "mt-0.5 text-[11px] uppercase tracking-kicker text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Support",
+    "tag": "div",
+    "classes": "kicker",
+    "href": null
+  },
+  {
+    "text": "If LCSign helped,",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "send a small",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "echo",
+    "tag": "span",
+    "classes": "text-bitan-500",
+    "href": null
+  },
+  {
+    "text": "back.",
+    "tag": "h2",
+    "classes": "display mt-4 text-[34px] leading-[1.15] text-ink",
+    "href": null
+  },
+  {
+    "text": "LCSign is built and maintained by huami alone. Servers, domains and dev cost are all covered out of pocket. A donation, or just a quick email, goes a long way — tell me what worked and what could be better.",
+    "tag": "p",
+    "classes": "mt-5 max-w-prose text-[15px] leading-relaxed text-ink-mute",
+    "href": null
+  },
+  {
+    "text": "Donate",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-bitan-100",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Buy the author a coffee",
+    "tag": "div",
+    "classes": "display text-[22px] leading-tight sm:text-[24px]",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Alipay and WeChat supported. Every cup keeps LCSign moving.",
+    "tag": "p",
+    "classes": "mt-5 text-sm leading-relaxed text-bitan-100 sm:text-[15px]",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Open donate page",
+    "tag": "div",
+    "classes": "relative mt-8 inline-flex items-center gap-1.5",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Community",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-bitan-500",
+    "href": "https://qm.qq.com/cgi-bin/qm/qr?k=hS-IXLsvhX7yYcOKcwb99p-ly7nRQnIW&jump_from=webapi&authKey=cm3aevYnx3bZoPIdJTm2xuu9e0BuMfnKdlDm0tgxDP3Fo0SZeqLiJiWRXmQFi0Aq"
+  },
+  {
+    "text": "Join the QQ group",
+    "tag": "div",
+    "classes": "display text-[22px] leading-tight text-ink sm:text-[24px]",
+    "href": "https://qm.qq.com/cgi-bin/qm/qr?k=hS-IXLsvhX7yYcOKcwb99p-ly7nRQnIW&jump_from=webapi&authKey=cm3aevYnx3bZoPIdJTm2xuu9e0BuMfnKdlDm0tgxDP3Fo0SZeqLiJiWRXmQFi0Aq"
+  },
+  {
+    "text": "Got questions? Let’s figure it out. Got ideas? Let’s talk.",
+    "tag": "p",
+    "classes": "mt-5 text-sm leading-relaxed text-ink-mute sm:text-[15px]",
+    "href": "https://qm.qq.com/cgi-bin/qm/qr?k=hS-IXLsvhX7yYcOKcwb99p-ly7nRQnIW&jump_from=webapi&authKey=cm3aevYnx3bZoPIdJTm2xuu9e0BuMfnKdlDm0tgxDP3Fo0SZeqLiJiWRXmQFi0Aq"
+  },
+  {
+    "text": "Join now",
+    "tag": "div",
+    "classes": "mt-8 inline-flex items-center gap-1.5 text-[13px]",
+    "href": "https://qm.qq.com/cgi-bin/qm/qr?k=hS-IXLsvhX7yYcOKcwb99p-ly7nRQnIW&jump_from=webapi&authKey=cm3aevYnx3bZoPIdJTm2xuu9e0BuMfnKdlDm0tgxDP3Fo0SZeqLiJiWRXmQFi0Aq"
+  },
+  {
+    "text": "Telegram",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-bitan-500",
+    "href": "https://t.me/huamidev"
+  },
+  {
+    "text": "Telegram channel",
+    "tag": "div",
+    "classes": "display text-[22px] leading-tight text-ink sm:text-[24px]",
+    "href": "https://t.me/huamidev"
+  },
+  {
+    "text": "@huamidev · Across time zones, united by the same passion.",
+    "tag": "p",
+    "classes": "mt-5 text-sm leading-relaxed text-ink-mute sm:text-[15px]",
+    "href": "https://t.me/huamidev"
+  },
+  {
+    "text": "Open Telegram",
+    "tag": "div",
+    "classes": "mt-8 inline-flex items-center gap-1.5 text-[13px]",
+    "href": "https://t.me/huamidev"
+  },
+  {
+    "text": "Contact",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-bitan-500",
+    "href": "mailto:huami1314@yahoo.com"
+  },
+  {
+    "text": "Email the author",
+    "tag": "div",
+    "classes": "display text-[22px] leading-tight text-ink sm:text-[24px]",
+    "href": "mailto:huami1314@yahoo.com"
+  },
+  {
+    "text": "huami1314@yahoo.com — reach me directly with feedback and ideas.",
+    "tag": "p",
+    "classes": "mt-5 text-sm leading-relaxed text-ink-mute sm:text-[15px]",
+    "href": "mailto:huami1314@yahoo.com"
+  },
+  {
+    "text": "Compose",
+    "tag": "div",
+    "classes": "mt-8 inline-flex items-center gap-1.5 text-[13px]",
+    "href": "mailto:huami1314@yahoo.com"
+  },
+  {
+    "text": "LCSign",
+    "tag": "span",
+    "classes": "text-base font-semibold tracking-tight",
+    "href": null
+  },
+  {
+    "text": "An on-device iOS packager & signer. Every step runs on your device — quiet, unobtrusive, and never uploads your files.",
+    "tag": "p",
+    "classes": "mt-5 max-w-md text-sm leading-relaxed text-white/55",
+    "href": null
+  },
+  {
+    "text": "Sections",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-white/45",
+    "href": null
+  },
+  {
+    "text": "Injection engine",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#engine"
+  },
+  {
+    "text": "In-app update",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#self-update"
+  },
+  {
+    "text": "Plugin import",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#injection"
+  },
+  {
+    "text": "All features",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#features"
+  },
+  {
+    "text": "File manager",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#files"
+  },
+  {
+    "text": "Workflow",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/#workflow"
+  },
+  {
+    "text": "Contact",
+    "tag": "div",
+    "classes": "text-[11px] font-semibold uppercase tracking-kicker text-white/45",
+    "href": null
+  },
+  {
+    "text": "Donate",
+    "tag": "a",
+    "classes": "inline-flex items-center gap-2 hover:text-bitan-300",
+    "href": "https://www.sign.lc/donate"
+  },
+  {
+    "text": "Join QQ group",
+    "tag": "a",
+    "classes": "inline-flex items-center gap-2 hover:text-bitan-300",
+    "href": "https://qm.qq.com/cgi-bin/qm/qr?k=hS-IXLsvhX7yYcOKcwb99p-ly7nRQnIW&jump_from=webapi&authKey=cm3aevYnx3bZoPIdJTm2xuu9e0BuMfnKdlDm0tgxDP3Fo0SZeqLiJiWRXmQFi0Aq"
+  },
+  {
+    "text": "Telegram channel",
+    "tag": "a",
+    "classes": "inline-flex items-center gap-2 hover:text-bitan-300",
+    "href": "https://t.me/huamidev"
+  },
+  {
+    "text": "huami1314@yahoo.com",
+    "tag": "a",
+    "classes": "inline-flex items-center gap-2 hover:text-bitan-300",
+    "href": "mailto:huami1314@yahoo.com"
+  },
+  {
+    "text": "2026",
+    "tag": "div",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "huamidev",
+    "tag": "div",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "All rights reserved.",
+    "tag": "div",
+    "classes": null,
+    "href": null
+  },
+  {
+    "text": "Service Agreement",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/agreement"
+  },
+  {
+    "text": "Privacy Policy",
+    "tag": "a",
+    "classes": "hover:text-bitan-300",
+    "href": "https://www.sign.lc/privacy"
+  },
+  {
+    "text": "1.1-7",
+    "tag": "span",
+    "classes": "text-white/30",
+    "href": null
+  }
+]
